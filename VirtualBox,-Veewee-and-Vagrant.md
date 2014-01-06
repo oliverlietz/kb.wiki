@@ -1,17 +1,16 @@
-installation and usage on Mac OS X (using Ruby 1.9 from [MacPorts](http://www.macports.org))
+installation and usage on Mac OS X (using Ruby 2.0 from [MacPorts](http://www.macports.org))
 
 VirtualBox
 ==========
 
-[download](https://www.virtualbox.org/wiki/Downloads) and install [VirtualBox](https://www.virtualbox.org) (`VirtualBox-4.3.2-90405-OSX.dmg`)
+[download](https://www.virtualbox.org/wiki/Downloads) and install [VirtualBox](https://www.virtualbox.org) (`VirtualBox-4.3.6-91406-OSX`)
 
 Veewee
 ======
 
 install [Veewee](https://github.com/jedi4ever/veewee) (0.3.12) with [gem](http://rubygems.org)
 
-`sudo /opt/local/bin/gem1.9 install fog -v 1.8` ([#611](https://github.com/jedi4ever/veewee/issues/611))<br>
-`sudo /opt/local/bin/gem1.9 install veewee`<br>
+`sudo /opt/local/bin/gem2.0 install veewee`<br>
 
 create a box based on [Ubuntu Server](http://www.ubuntu.com/server) 13.10 (`amd64`) with [Docker](https://www.docker.io)
 
@@ -24,11 +23,11 @@ create a box based on [Ubuntu Server](http://www.ubuntu.com/server) 13.10 (`amd6
 Vagrant
 =======
 
-[download](http://downloads.vagrantup.com) and install [Vagrant](http://vagrantup.com) (`Vagrant-1.3.5.dmg`)
+[download](http://downloads.vagrantup.com) and install [Vagrant](http://vagrantup.com) (`Vagrant-1.4.2.dmg`)
 
-`/Applications/Vagrant/bin/vagrant box add 'ubuntu-docker' 'ubuntu-docker.box'`<br>
-`/Applications/Vagrant/bin/vagrant init 'ubuntu-docker'`<br>
-`/Applications/Vagrant/bin/vagrant up`<br>
-`/Applications/Vagrant/bin/vagrant ssh`<br>
+`vagrant box add 'ubuntu-docker' 'ubuntu-docker.box'`<br>
+`vagrant init 'ubuntu-docker'`<br>
+`vagrant up`<br>
+`vagrant ssh`<br>
 [do something in running VM]<br>
-`/Applications/Vagrant/bin/vagrant destroy` (`suspend`|`halt`|`destroy`)<br>
+`vagrant destroy` (`suspend`|`halt`|`destroy`)<br>
