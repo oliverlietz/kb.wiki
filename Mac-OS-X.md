@@ -1,6 +1,3 @@
-Mac OS X
-========
-
 create a bootable installer ([Create a bootable installer for OS X Mavericks or Yosemite](http://support.apple.com/en-us/HT201372)):
 
     sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Yosemite.app
