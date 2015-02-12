@@ -1,16 +1,16 @@
-installation and usage on Mac OS X (using Ruby 2.0 from [MacPorts](http://www.macports.org))
+installation and usage on Mac OS X (using Ruby 2.2 from [MacPorts](http://www.macports.org))
 
 VirtualBox
 ==========
 
-[download](https://www.virtualbox.org/wiki/Downloads) and install [VirtualBox](https://www.virtualbox.org) (`VirtualBox-4.3.6-91406-OSX`)
+[download](https://www.virtualbox.org/wiki/Downloads) and install [VirtualBox](https://www.virtualbox.org) (`VirtualBox-4.3.20-96996-OSX.dmg`)
 
 Veewee
 ======
 
-install [Veewee](https://github.com/jedi4ever/veewee) (0.3.12) with [gem](http://rubygems.org)
+install [Veewee](https://github.com/jedi4ever/veewee) (0.4.5.1) with [gem](http://rubygems.org)
 
-`sudo /opt/local/bin/gem2.0 install veewee`<br>
+`sudo /opt/local/bin/gem2.2 install veewee`<br>
 
 create a box based on [Ubuntu Server](http://www.ubuntu.com/server) 13.10 (`amd64`) with [Docker](https://www.docker.io)
 
@@ -23,7 +23,7 @@ create a box based on [Ubuntu Server](http://www.ubuntu.com/server) 13.10 (`amd6
 Vagrant
 =======
 
-[download](http://downloads.vagrantup.com) and install [Vagrant](http://vagrantup.com) (`Vagrant-1.4.2.dmg`)
+[download](http://www.vagrantup.com/downloads.html) and install [Vagrant](http://vagrantup.com) (`vagrant_1.7.2.dmg`)
 
 `vagrant box add 'ubuntu-docker' 'ubuntu-docker.box'`<br>
 `vagrant init 'ubuntu-docker'`<br>
