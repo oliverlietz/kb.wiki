@@ -37,3 +37,9 @@ prevent `.DS_Store` file creation on remote filesystems:
 
 
 [GParted](http://gparted.sourceforge.net) - when the system disk is fucked up and the OS X Installer can't handle it
+
+convert ISO to DMG and write to USB media ([HDIUTIL(1)](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man1/hdiutil.1.html)):
+
+    hdiutil convert -format UDRW -o ubuntu-14.04.2-desktop-amd64 ubuntu-14.04.2-desktop-amd64.iso
+
+    sudo dd if=ubuntu-14.04.2-desktop-amd64.dmg of=/dev/disk3 bs=4096
