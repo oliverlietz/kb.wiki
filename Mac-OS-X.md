@@ -1,6 +1,6 @@
-create a bootable installer ([Create a bootable installer for OS X Mavericks or Yosemite](http://support.apple.com/en-us/HT201372)):
+create a bootable installer ([Create a bootable installer for OS X](http://support.apple.com/en-us/HT201372)):
 
-    sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Yosemite.app
+    sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app
 
 always boot verbose ([OS X: What is Safe Boot, Safe Mode?](http://support.apple.com/en-us/HT201262)):
 
